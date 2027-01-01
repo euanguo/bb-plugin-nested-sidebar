@@ -1,3 +1,12 @@
+> **Moved to Harbor:** Nest (`nested-sidebar`) has been superseded by **Harbor**. Please install Harbor instead for ongoing updates, Feature Hub, and worktree-aware navigation:
+>
+> ```sh
+> bb plugin install harbor
+> ```
+>
+> Marketplace: https://getbb.app/marketplace/harbor  
+> Source: https://github.com/euanguo/euanguo-plugins/tree/main/plugins/harbor
+
 <div align="center">
 
 <picture>
